@@ -144,7 +144,44 @@ Puedes registrar un nuevo usuario o usar la API para crear uno de prueba.
 
 ## 🌐 Deploy
 
-La aplicación está desplegada en: [URL del deploy]
+### Deploy en Vercel (Recomendado)
+
+1. **Sube el código a GitHub** (ya hecho)
+   - Repositorio: https://github.com/Franchiiisss/Hack22.git
+
+2. **Conecta con Vercel**
+   - Ve a [vercel.com](https://vercel.com) y crea una cuenta
+   - Haz clic en "New Project"
+   - Importa tu repositorio desde GitHub
+   - Vercel detectará automáticamente que es un proyecto Vite
+
+3. **Configura las variables de entorno**
+   - En la sección "Environment Variables", agrega:
+   - `VITE_API_BASE_URL` = `https://cs2031-2025-2-hackathon-2-backend-production.up.railway.app/v1`
+
+4. **Deploy**
+   - Haz clic en "Deploy"
+   - Vercel construirá tu aplicación y te dará una URL pública
+
+### Deploy en Netlify (Alternativa)
+
+1. **Conecta con Netlify**
+   - Ve a [netlify.com](https://netlify.com)
+   - "Add new site" > "Import an existing project"
+   - Conecta con GitHub y selecciona tu repositorio
+
+2. **Configura el build**
+   - Build command: `npm run build`
+   - Publish directory: `dist`
+   - En "Environment variables", agrega:
+     - `VITE_API_BASE_URL` = `https://cs2031-2025-2-hackathon-2-backend-production.up.railway.app/v1`
+
+3. **Deploy**
+   - Haz clic en "Deploy site"
+
+### URL de Deploy
+
+La aplicación estará desplegada en: [Tu URL de Vercel/Netlify aquí]
 
 ## 📝 Notas de Desarrollo
 
