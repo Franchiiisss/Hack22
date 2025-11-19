@@ -4,7 +4,7 @@ Aplicación web de gestión de tareas y proyectos construida con React, TypeScri
 
 ## 🚀 Tecnologías Utilizadas
 --
-- **React 19** con TypeScript
+- **React 19** con TypeScript.
 - **React Router** para navegación
 - **Tailwind CSS** para estilos
 - **Axios** para peticiones HTTP
