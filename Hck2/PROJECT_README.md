@@ -3,7 +3,7 @@
 Aplicación web de gestión de tareas y proyectos construida con React, TypeScript y Tailwind CSS para el Hackathon #2.
 
 ## 🚀 Tecnologías Utilizadas
-
+--
 - **React 19** con TypeScript
 - **React Router** para navegación
 - **Tailwind CSS** para estilos
